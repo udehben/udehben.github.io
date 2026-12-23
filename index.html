@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Benedict Udeh</title>
 <meta name="claude:search" content="A personal portfolio website for a program and communications specialist. It shows a short introduction, key results, and a list of selected projects with goals, roles and results. It looks like a warm one-page personal site with a red earth hero and portrait photo, project cards, and photos from speaking events.">
@@ -22,10 +23,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#1a0f0b);--ink:light-dark(#22130d,#f6ebe5);--soft:light-dark(#5e4a41,#c9b2a7);
---teal:light-dark(#8f3a1f,#6e2c17);--teal2:light-dark(#f8ece6,#2a1810);--sun:#f2c078;--line:light-dark(#ead6cc,#45291d)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;
+--bg:#ffffff;--ink:#22130d;--soft:#5e4a41;
+--teal:#8f3a1f;--teal2:#f8ece6;--sun:#f2c078;--line:#ead6cc}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -57,16 +57,12 @@ header p{color:#f3ddd3;max-width:60ch}
 .talks figcaption{margin-top:10px;color:var(--soft);font-size:15px}
 .stats{background:var(--teal2)}
 .stat strong{display:block;font-family:Sora,sans-serif;font-size:clamp(30px,4vw,44px);color:var(--teal);line-height:1.1}
-:root[data-theme=dark] .stat strong{color:var(--sun)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .stat strong{color:var(--sun)}}
 .stat span{color:var(--soft);font-size:15px}
 h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:28px}
 .projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 article{border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:12px}
 article.big{grid-column:1/-1}
 article .org{font-size:14px;font-weight:600;color:var(--teal)}
-:root[data-theme=dark] article .org{color:var(--sun)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) article .org{color:var(--sun)}}
 article h3{font-size:clamp(21px,2.4vw,26px)}
 article p{margin:0}
 article ul{margin:0;padding-left:20px}
@@ -77,8 +73,6 @@ article li{margin:4px 0}
 .res{background:var(--teal2);border-radius:12px;padding:14px 18px}
 .links{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:500;margin-top:auto;padding-top:6px}
 .links a{color:var(--teal)}
-:root[data-theme=dark] .links a{color:#f2c078}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .links a{color:#f2c078}}
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,56px)}
 .about p{margin:0 0 14px}
 .about h2{margin-bottom:0}
