@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Benedict Udeh</title>
 <meta name="claude:search" content="A personal portfolio website for a program and communications specialist. It shows a short introduction, key results, and a list of selected projects with goals, roles and results. It looks like a warm one-page personal site with a red earth hero and portrait photo, project cards, and photos from speaking events.">
@@ -23,9 +23,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;
---bg:#ffffff;--ink:#22130d;--soft:#5e4a41;
---teal:#8f3a1f;--teal2:#f8ece6;--sun:#f2c078;--line:#ead6cc}
+:root{color-scheme:light dark;
+--bg:#ffffff;--ink:#22130d;--soft:#5e4a41;--line:#ece3d6;
+--head:#8f3a1f;--headsoft:#f3ddd3;--cream:#fbf7ec;--accent:#8f3a1f;--sun:#f2c078}
+@media(prefers-color-scheme:dark){:root{
+--bg:#161514;--ink:#ece8e3;--soft:#b3aaa2;--line:#34302d;
+--head:#211e1c;--headsoft:#cfc6bf;--cream:#1f1d1b;--accent:#f2c078}
+nav{border-bottom:3px solid #8f3a1f}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -35,16 +39,16 @@ a{color:inherit;text-underline-offset:3px}
 a:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
 .band{padding-block:clamp(36px,6vw,80px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1180px;margin:0 auto}
-nav{position:sticky;top:0;z-index:5;background:var(--teal);color:#fff;padding:12px max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:var(--head);color:#fff;padding:12px max(5vw,16px)}
 nav .wrap{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
 nav b{font-family:Sora,sans-serif;font-size:18px;margin-right:auto}
 nav a{text-decoration:none;font-size:15px;opacity:.9;padding:8px 0}
 nav a:hover{opacity:1;text-decoration:underline}
-header{background:var(--teal);color:#fff}
+header{background:var(--head);color:#fff}
 header .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 header h1{font-size:clamp(36px,5.5vw,56px)}
 header .lead{font-size:clamp(19px,2.2vw,23px);line-height:1.45;margin:18px 0 22px;max-width:34ch}
-header p{color:#f3ddd3;max-width:60ch}
+header p{color:var(--headsoft);max-width:60ch}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--sun);color:#2a1208}
 .btn.ghost{background:transparent;color:#fff;border:2px solid #ffffff88}
@@ -55,14 +59,14 @@ header p{color:#f3ddd3;max-width:60ch}
 .talks figure{margin:0}
 .talks img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:18px}
 .talks figcaption{margin-top:10px;color:var(--soft);font-size:15px}
-.stats{background:var(--teal2)}
-.stat strong{display:block;font-family:Sora,sans-serif;font-size:clamp(30px,4vw,44px);color:var(--teal);line-height:1.1}
+.stats{background:var(--cream)}
+.stat strong{display:block;font-family:Sora,sans-serif;font-size:clamp(30px,4vw,44px);color:var(--accent);line-height:1.1}
 .stat span{color:var(--soft);font-size:15px}
 h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:28px}
 .projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 article{border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:12px}
 article.big{grid-column:1/-1}
-article .org{font-size:14px;font-weight:600;color:var(--teal)}
+article .org{font-size:14px;font-weight:600;color:var(--accent)}
 article h3{font-size:clamp(21px,2.4vw,26px)}
 article p{margin:0}
 article ul{margin:0;padding-left:20px}
@@ -70,16 +74,16 @@ article li{margin:4px 0}
 .label{font-weight:600}
 .proof{color:#fff;font-weight:600;font-size:18px;border-top:1px solid #ffffff44;padding-top:14px;margin-top:18px}
 .res ul{margin:6px 0 0}
-.res{background:var(--teal2);border-radius:12px;padding:14px 18px}
+.res{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
 .links{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:500;margin-top:auto;padding-top:6px}
-.links a{color:var(--teal)}
+.links a{color:var(--accent)}
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,56px)}
 .about p{margin:0 0 14px}
 .about h2{margin-bottom:0}
-footer{background:var(--teal);color:#fff}
+footer{background:var(--head);color:#fff}
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
 footer h2{margin:0 0 8px}
-footer p{margin:0;color:#f3ddd3}
+footer p{margin:0;color:var(--headsoft)}
 @media(max-width:820px){header .wrap,.about,.projects{grid-template-columns:minmax(0,1fr)}nav .links-nav{display:none}.talks{grid-template-columns:minmax(0,1fr)}.me{width:min(80%,320px)}}
 </style>
 </head>
